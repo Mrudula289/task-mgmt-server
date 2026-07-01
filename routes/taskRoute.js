@@ -5,7 +5,7 @@ getAllTasks,
 getTaskByID,
 updateStatus,
 updateTask,
-daleteTask
+deleteTask
 } = require('../controllers/taskController')
 const {auth, admin} =require('../middleware/auth')
 
@@ -16,7 +16,7 @@ router.get('/getAll',auth, getAllTasks)
 router.get('/getTask/:ID',auth, getTaskByID)
 router.patch('/updateStatus/:ID', auth,updateStatus)
 router.put('/updateTask/:ID',auth,admin, updateTask)
-router.delete('/delete/:ID',auth,admin, daleteTask)
+router.delete('/delete/:ID',auth,admin, deleteTask)
 
 
 

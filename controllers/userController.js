@@ -65,6 +65,9 @@ const getUserInfo = async(req,res) =>{
         res.status(500).send({msg:"Server error", success:false})
     }
 }
+const getAllUsers=async(req,res)=>{
+    
+}
 
 module.exports = {
     register, login, getUserInfo

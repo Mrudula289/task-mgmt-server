@@ -94,7 +94,7 @@ async function updateTask(req,res){
         res.status(500).send({msg:"Server error"})
     }
 }
-async function daleteTask(req,res){
+async function deleteTask(req,res){
     const ID = req.params.ID
     try {
         const taskForDelete = await Task.findByPk(ID)
@@ -119,5 +119,5 @@ getAllTasks,
 getTaskByID,
 updateStatus,
 updateTask,
-daleteTask
+deleteTask
 }
